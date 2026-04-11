@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment</title>
+</head>
+<body>
+
+<h2>Pay ₹1</h2>
+<button id="payBtn">Pay Now</button>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script>
+document.getElementById("payBtn").onclick = function () {
+
+    var options = {
+        "key": "rzp_test_Sbx2j56ZPVpW7l",
+        "amount": "100",
+        "currency": "INR",
+        "name": "My Project",
+        "description": "Test Payment",
+
+        "handler": function (){
+            alert("✅ Payment Successful");
+            window.location.href="booking.php";
+        }
+    };
+
+    var rzp = new Razorpay(options);
+    rzp.open();
+};
+
+
+
+    const params = new URLSearchParams(window.location.search);
+    const amount = params.get("amount");
+
+    if(amount){
+        document.getElementById("payAmount").innerText = "Pay ₹" + amount;
+    }
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Trade Map AI</title>
+
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+
+<body>
+
+<h1>🌍 Trade Map AI System</h1>
+
+<h2>🔍 Search Trade News</h2>
+<input id="searchInput" placeholder="trade / war"/>
+<button onclick="searchTopic()">Search</button>
+<div id="topicDesc"></div>
+
+<hr/>
+
+<h2>📊 Analyze Country</h2>
+<input id="singleCountry" placeholder="India"/>
+<button onclick="analyzeCountry()">Analyze</button>
+<div id="countryResult"></div>
+
+<hr/>
+
+<h2>🌍 Trade Routes</h2>
+<input id="from" placeholder="From"/>
+<input id="to" placeholder="To"/>
+<button onclick="getRoute()">Show Routes</button>
+
+<div id="routeInfo"></div>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

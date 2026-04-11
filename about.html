@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Trade System | About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        .font-display { font-family: 'Playfair Display', sans-serif; }
+        
+        .nav-link { position: relative; }
+        .nav-link:after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #14b8a6; transition: width 0.3s ease; }
+        .nav-link:hover:after { width: 100%; }
+        
+        .fade-in { opacity: 0; transform: translateY(60px); transition: all 1s cubic-bezier(0.25, 0.1, 0.25, 1); }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        
+        .glow-card { 
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); 
+        }
+        .glow-card:hover { 
+            transform: translateY(-18px) scale(1.04); 
+            box-shadow: 0 35px 70px -15px rgba(20, 184, 166, 0.4); 
+        }
+        
+        .hero-bg { 
+            background-image: url('https://oceansidelogistics.com/wp-content/uploads/2024/06/Global-Trade-2_2024_v1_VS_WEB.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 overflow-x-hidden">
+
+    <!-- Slim Navbar with Your Logo -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-slate-950/95 backdrop-blur-xl border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Your Logo -->
+            <div class="flex items-center gap-3">
+                <img src="logo.png" 
+                     alt="Smart Trade System Logo" 
+                     class="h-12 w-auto">
+                <!-- Replace the src above with the actual direct link to your logo image -->
+            </div>
+
+            <div class="hidden md:flex items-center gap-8 text-base font-medium">
+                <a href="index.html" class="nav-link text-slate-300 hover:text-white">Home</a>
+                <a href="solutions.html" class="nav-link text-slate-300 hover:text-white">Solutions</a>
+                <a href="features.html" class="nav-link text-slate-300 hover:text-white">Features</a>
+                
+                <a href="about.html" class="nav-link text-white">About</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button onclick="window.location.href='signin.php'" class="px-6 py-2.5 text-sm font-medium hover:text-cyan-300">Log in</button>
+                <button onclick="window.location.href='signup.html'" class="px-7 py-2.5 bg-white text-slate-950 rounded-2xl font-semibold text-sm hover:bg-cyan-100 active:scale-95">Sign up free</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO with Strongly Highlighted Background Image -->
+    <section class="relative min-h-screen flex items-center overflow-hidden hero-bg">
+        <!-- Lighter overlay so background image is prominently highlighted -->
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/55 via-slate-950/40 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-slate-950/25 to-slate-950/55"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <h1 class="font-display text-6xl md:text-7xl font-bold leading-none tracking-[-3px] text-white fade-in">
+                Smart Trade System
+            </h1>
+            <p class="mt-6 text-2xl text-slate-300 max-w-3xl mx-auto fade-in" style="transition-delay: 300ms;">
+                We provide intelligent, secure, and efficient solutions for global import and export.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVICES WE PROVIDE -->
+    <section class="py-24 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-display text-5xl font-bold">What We Provide</h2>
+                <p class="mt-4 text-slate-400 text-xl">Complete solutions for modern global trade</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="glow-card bg-slate-900 rounded-3xl overflow-hidden border border-slate-700 fade-in">
+                    <div class="h-64 bg-cover bg-center" 
+                         style="background-image: url('https://oceansidelogistics.com/wp-content/uploads/2024/06/Global-Trade-2_2024_v1_VS_WEB.jpg');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Ocean Freight Services</h3>
+                        <p class="text-slate-400">Full container load and less than container load shipping with real-time tracking and AI route optimization.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="glow-card bg-slate-900 rounded-3xl overflow-hidden border border-slate-700 fade-in" style="transition-delay: 100ms;">
+                    <div class="h-64 bg-cover bg-center" 
+                         style="background-image: url('https://icsgloballogistics.com/wp-content/uploads/2024/01/tracking-cargo-and-shipping.jpg');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Air Freight & Express</h3>
+                        <p class="text-slate-400">Fast and reliable air cargo solutions for time-sensitive shipments with live flight tracking.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="glow-card bg-slate-900 rounded-3xl overflow-hidden border border-slate-700 fade-in" style="transition-delay: 200ms;">
+                    <div class="h-64 bg-cover bg-center" 
+                         style="background-image: url('https://tse4.mm.bing.net/th/id/OIP.YTf9cFreR6suFxyeo4KJAAHaD8?rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Customs Clearance</h3>
+                        <p class="text-slate-400">Automated customs documentation, compliance checks, and duty calculation across 100+ countries.</p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="glow-card bg-slate-900 rounded-3xl overflow-hidden border border-slate-700 fade-in">
+                    <div class="h-64 bg-cover bg-center" 
+                         style="background-image: url('https://www.varaallied.com.au/theme/varaalliedcomau/assets/public/Image/blog/Shipping_Terms_for_International_Trade.jpg');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Warehousing & Distribution</h3>
+                        <p class="text-slate-400">Smart warehousing, inventory management, and last-mile delivery solutions.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="glow-card bg-slate-900 rounded-3xl overflow-hidden border border-slate-700 fade-in" style="transition-delay: 100ms;">
+                    <div class="h-64 bg-cover bg-center" 
+                         style="background-image: url('https://picsum.photos/id/1015/1200/800');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Real-Time Cargo Tracking</h3>
+                        <p class="text-slate-400">Complete visibility of your shipments from origin to final destination with instant updates.</p>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="glow-card bg-slate-900 rounded-3xl overflow-hidden border border-slate-700 fade-in" style="transition-delay: 200ms;">
+                    <div class="h-64 bg-cover bg-center" 
+                         style="background-image: url('https://tse4.mm.bing.net/th/id/OIP.XKe8C5ITbsr0h_Os4ttWPAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Secure Document Exchange</h3>
+                        <p class="text-slate-400">SFTP-secure platform for all trade documents with bank-level encryption.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES SECTION -->
+    <section class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-display text-4xl font-bold">What Makes Us Different</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="text-center fade-in">
+                    <div class="text-6xl mb-6">🚀</div>
+                    <h3 class="text-2xl font-semibold mb-3">AI-Powered Intelligence</h3>
+                    <p class="text-slate-400">Smart algorithms that optimize routes and predict delays before they happen.</p>
+                </div>
+                <div class="text-center fade-in" style="transition-delay: 150ms;">
+                    <div class="text-6xl mb-6">🔒</div>
+                    <h3 class="text-2xl font-semibold mb-3">Unbreakable Security</h3>
+                    <p class="text-slate-400">SFTP-level protection for every document and transaction.</p>
+                </div>
+                <div class="text-center fade-in" style="transition-delay: 300ms;">
+                    <div class="text-6xl mb-6">🌍</div>
+                    <h3 class="text-2xl font-semibold mb-3">True Global Reach</h3>
+                    <p class="text-slate-400">Seamless connectivity across 120+ countries and major trade hubs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="relative py-28 bg-cover bg-center" 
+             style="background-image: url('https://static.vecteezy.com/system/resources/previews/020/655/712/non_2x/global-business-logistics-transport-import-export-and-international-trade-concept-logistic-distribution-of-containers-cargo-freight-ship-train-truck-airplane-transportation-industry-background-photo.jpg');">
+        <div class="absolute inset-0 bg-slate-950/80"></div>
+        <div class="relative z-10 max-w-3xl mx-auto text-center px-6">
+            <h2 class="font-display text-5xl font-bold text-white mb-8">Ready to experience smarter global trade?</h2>
+            <button onclick="window.location.href='signup.html'" 
+                    class="px-16 py-7 bg-gradient-to-r from-cyan-400 to-teal-400 text-slate-950 font-semibold text-xl rounded-3xl hover:scale-105 transition-all shadow-2xl">
+                Join Smart Trade System Today
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-10">
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-3 mb-6">
+                        <img src="https://i.ibb.co/your-logo-placeholder/logo.png" 
+                             alt="Smart Trade System Logo" 
+                             class="h-12 w-auto">
+                        <span class="font-display text-3xl font-bold text-white">SMART TRADE SYSTEM</span>
+                    </div>
+                    <p class="text-slate-400">Making global import and export effortless through intelligent technology and real-time visibility.</p>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold mb-6 text-white">Platform</h4>
+                    <div class="space-y-3 text-slate-400 text-sm">
+                        <div>Solutions</div>
+                        <div>Tracking</div>
+                        <div>Pricing</div>
+                    </div>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold mb-6 text-white">Company</h4>
+                    <div class="space-y-3 text-slate-400 text-sm">
+                        <div>About Us</div>
+                        <div>Careers</div>
+                        <div>Contact</div>
+                    </div>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="font-semibold mb-6 text-white">Legal</h4>
+                    <div class="space-y-3 text-slate-400 text-sm">
+                        <div>Privacy</div>
+                        <div>Terms</div>
+                        <div>Security</div>
+                    </div>
+                    <div class="mt-10 text-xs text-slate-500">
+                        © 2026 Smart Trade System • National Hackathon • Bengaluru
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function handleFadeIns() {
+            const els = document.querySelectorAll('.fade-in');
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+            }, { threshold: 0.15 });
+            els.forEach(el => obs.observe(el));
+        }
+
+        window.onload = () => {
+            handleFadeIns();
+        };
+    </script>
+</body>
+</html>

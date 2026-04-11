@@ -1,0 +1,20 @@
+# Ignore node modules everywhere
+node_modules/
+**/node_modules/
+
+# Ignore environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Optional (good practice)
+vendor/
+**/vendor/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
