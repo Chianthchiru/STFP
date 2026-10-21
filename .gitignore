@@ -1,20 +1,17 @@
-# Ignore node modules everywhere
+# Node
 node_modules/
-**/node_modules/
+trade-map/node_modules/
 
-# Ignore environment files
+# Env files
 .env
 .env.*
-**/.env
-**/.env.*
 
-# Optional (good practice)
+# Vendor (PHP Composer)
 vendor/
-**/vendor/
-
-# Logs
-*.log
 
 # OS files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
