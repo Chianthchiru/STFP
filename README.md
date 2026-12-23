@@ -1,45 +1,58 @@
-
 # Smart Trade Facilitation Platform (STFP)
 
-## Project Overview
+A web application prototype for organizing import-export bookings, shipment information and trade-related decisions. It includes PHP booking and administration workflows and a separate Node.js/Express trade-map service.
 
-Smart Trade Facilitation Platform is a web-based application designed to support import-export operations, shipment information management and trade-risk monitoring through a centralized platform.
+## Features
+- User signup, sign-in and OTP verification workflow.
+- Shipment bookings with sender, recipient, goods and package details.
+- User order views and administrative booking and user management.
+- PDF invoice generation with Dompdf.
+- Currency-conversion interface using exchange-rate data.
+- Trade-map module with news retrieval, rule-based analysis and route-related estimates.
 
-## Objectives
+## Technology stack
+| Layer | Technology |
+| --- | --- |
+| Main application | PHP, HTML, CSS, JavaScript |
+| Database | MySQL / MariaDB via MySQLi |
+| PDF and email libraries | Composer, Dompdf, PHPMailer |
+| Trade-map service | Node.js, Express, CORS, node-fetch |
+| External services | Exchange-rate and news data APIs |
 
-- Simplify trade-related information management.
-- Improve visibility into shipment and logistics information.
-- Support informed decision-making.
-- Reduce manual information handling.
+## Architecture
+```mermaid
+flowchart LR
+  A[Browser] --> B[PHP application]
+  B --> C[(MySQL database)]
+  B --> D[PDF invoices]
+  A --> E[Express trade-map service]
+  E --> F[External news services]
+```
 
-## Key Features
+## Local setup
+Install a PHP-capable web server, PHP with MySQLi, Composer and MySQL/MariaDB. Run `composer install` in the repository root. Create a local test database matching the PHP queries; a complete migration is not included. Configure credentials locally instead of committing them.
 
-- Shipment information management
-- Trade-risk and logistics updates
-- Centralized information dashboard
-- Structured data management
-- User-friendly web interface
+For the separate trade-map module:
+```bash
+cd trade-map
+npm ci
+```
+Review external API configuration and use environment-based credentials before starting `node server.js` (port 3000).
 
-## Applications
+## Repository guide
+| Path | Purpose |
+| --- | --- |
+| index.html, features.html, solutions.html | Main web pages |
+| booking.php, myOrders.php, orderDetails.php | Booking and order workflows |
+| adminDashboard.php, admin-bookings.php, admin-users.php | Administration |
+| invoice.php | PDF invoices |
+| currency.php | Currency conversion |
+| trade-map/ | Express service and map interface |
 
-- Import and export management
-- Logistics and supply chain operations
-- Trade information monitoring
-- Business decision support
+## Limitations and future work
+This is a development demonstration, not a production logistics or payment platform. External estimates depend on data availability and are not verified shipping routes. Database setup, payment workflow, authorization and configuration need further validation. Do not use real customer data or commit credentials. Future work includes advanced tracking, predictive trade analytics and additional service integrations.
 
-## Future Enhancements
+## Contributors
+See the repository contribution history for attribution.
 
-- Advanced shipment tracking
-- Predictive trade-risk analytics
-- Automated notifications
-- Integration with additional logistics services
-
-## Developer
-
-**Chiranth D E**
-
-Master of Computer Applications (MCA)  
-RV Institute of Technology and Management, Bengaluru
-
-[LinkedIn](https://www.linkedin.com/in/chiranthde) |
-[GitHub](https://github.com/Chianthchiru)
+Repository maintainer: [Chiranth D E](https://github.com/Chianthchiru) | [LinkedIn](https://www.linkedin.com/in/chiranthde)
